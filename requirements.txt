@@ -1,0 +1,6 @@
+numpy
+matplotlib
+datasets
+jupyter
+ipykernel
+nbformat
